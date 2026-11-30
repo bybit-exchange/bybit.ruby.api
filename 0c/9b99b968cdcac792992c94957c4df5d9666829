@@ -1,0 +1,38 @@
+lib/bybit/client.rb
+  s_8f64f64333580c::t_e92e3db9208330 51
+  s_8f64f64333580c::t_a78ca89d76e4ee 29,49-50,73
+CHANGELOG.md
+  s_8f64f64333580c::t_dd8d17ea5e8dc8 1-11
+lib/bybit/rest_api/institution_service.rb
+  s_e381ab1ff83298::t_575c326a9ed73a 1-17
+lib/bybit/rest_api/spot_margin_service.rb
+  s_e381ab1ff83298::t_82f5c63783bc73 318-339
+lib/bybit/version.rb
+  s_e381ab1ff83298::t_00e1f8de4b14ef 4
+spec/generated/rest_api_generated_spec.rb
+  s_8f64f64333580c::t_1943f48639d68b 1497-1530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "0c9b99b968cdcac792992c94957c4df5d9666829",
+  "prompts": {},
+  "sessions": {
+    "s_8f64f64333580c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b19-b55a-77c2-ba27-be6ed8bd9b81",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    },
+    "s_e381ab1ff83298": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22af2-4402-72e1-bdf3-689c8a1d9431",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    }
+  }
+}
