@@ -1,3 +1,14 @@
+## 0.1.4 — 2026-11-30
+
+### Added
+- `InstitutionService#query_connection_limit(...)`
+- `SpotMarginService#get_trade_auto_repay(...)`
+- `SpotMarginService#set_trade_auto_repay(...)`
+
+### Sources
+- OpenAPI: `1ee30301d25814a21b9164bee7aff6e3a4c6ca80`
+- Docs: `5c4f5ec55b903cc3f814cf34edf86efb6c5113da`
+
 # Changelog
 
 All notable changes to this project will be documented in this file.

@@ -1494,5 +1494,39 @@ RSpec.describe 'generated REST API contracts' do
     )
     service.stop_strategy(strategy_id: 'strategy_id-value')
   end
+
+  # endpoint: GET /v5/ins/connection-limit
+  it 'dispatches this generated endpoint' do
+    session = instance_double(Bybit::Session)
+    service = Bybit::RestApi::InstitutionService.new(session)
+    expect(session).to receive(:sign_request).with(
+      method: :get,
+      path: '/v5/ins/connection-limit'
+    )
+    service.query_connection_limit
+  end
+
+  # endpoint: GET /v5/spot-margin-trade/get-trade-auto-repay
+  it 'dispatches this generated endpoint' do
+    session = instance_double(Bybit::Session)
+    service = Bybit::RestApi::SpotMarginService.new(session)
+    expect(session).to receive(:sign_request).with(
+      method: :get,
+      path: '/v5/spot-margin-trade/get-trade-auto-repay'
+    )
+    service.get_trade_auto_repay
+  end
+
+  # endpoint: POST /v5/spot-margin-trade/set-trade-auto-repay
+  it 'dispatches this generated endpoint' do
+    session = instance_double(Bybit::Session)
+    service = Bybit::RestApi::SpotMarginService.new(session)
+    expect(session).to receive(:sign_request).with(
+      method: :post,
+      path: '/v5/spot-margin-trade/set-trade-auto-repay',
+      body: { autoRepay: 'auto_repay-value' }
+    )
+    service.set_trade_auto_repay(auto_repay: 'auto_repay-value')
+  end
   # gen-sdk-ruby:generated-service-specs:end
 end
