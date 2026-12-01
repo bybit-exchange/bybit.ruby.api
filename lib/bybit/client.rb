@@ -26,6 +26,7 @@ require 'bybit/rest_api/spot_x_service'
 require 'bybit/rest_api/spread_trade_service'
 require 'bybit/rest_api/strategy_service'
 require 'bybit/rest_api/tax_service'
+require 'bybit/rest_api/institution_service'
 # gen-sdk-ruby:service-requires:end
 
 module Bybit
@@ -45,9 +46,9 @@ module Bybit
   class Client
     # gen-sdk-ruby:client-readers:start
     attr_reader :account, :affiliate, :alpha, :asset, :bot, :broker, :crypto_loan, :earn,
-                :event, :fiat, :institutional_loan, :market, :misc, :p2p, :position,
-                :pre_upgrade, :referral, :rfq, :spot_margin, :spot_x, :spread_trade,
-                :strategy, :tax, :trade, :user
+                :event, :fiat, :institution, :institutional_loan, :market, :misc, :p2p,
+                :position, :pre_upgrade, :referral, :rfq, :spot_margin, :spot_x,
+                :spread_trade, :strategy, :tax, :trade, :user
 
     # gen-sdk-ruby:client-readers:end
 
@@ -69,6 +70,7 @@ module Bybit
         earn: RestApi::EarnService,
         event: RestApi::EventService,
         fiat: RestApi::FiatService,
+        institution: RestApi::InstitutionService,
         institutional_loan: RestApi::InstitutionalLoanService,
         market: RestApi::MarketService,
         misc: RestApi::MiscService,

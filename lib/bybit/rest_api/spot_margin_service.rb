@@ -315,6 +315,28 @@ module Bybit
         params = Bybit::Utils::WireKeys.camelize({ orderId: order_id })
         @session.sign_request(method: :post, path: '/v5/spot-margin-trade/fixedborrow-order-cancel', body: params)
       end
+
+      # Get Trade Auto Repay
+      #
+      # GET /v5/spot-margin-trade/get-trade-auto-repay
+      #
+      # @return [Hash] Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+      # @see https://bybit-exchange.github.io/docs/v5/spot-margin-trade/get-trade-auto-repay
+      def get_trade_auto_repay
+        @session.sign_request(method: :get, path: '/v5/spot-margin-trade/get-trade-auto-repay')
+      end
+
+      # Set Trade Auto Repay
+      #
+      # POST /v5/spot-margin-trade/set-trade-auto-repay
+      #
+      # @param auto_repay [String] "1" enables trade auto repayment; "0" disables it.
+      # @return [Hash] Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+      # @see https://bybit-exchange.github.io/docs/v5/spot-margin-trade/set-trade-auto-repay
+      def set_trade_auto_repay(auto_repay:)
+        params = Bybit::Utils::WireKeys.camelize({ autoRepay: auto_repay })
+        @session.sign_request(method: :post, path: '/v5/spot-margin-trade/set-trade-auto-repay', body: params)
+      end
     end
   end
 end
