@@ -1,0 +1,33 @@
+lib/bybit/rest_api/fiat_service.rb
+  s_9b7b41d1e79447::t_08d1ae03dd3456 108-131
+spec/generated/rest_api_generated_spec.rb
+  s_9b7b41d1e79447::t_08d1ae03dd3456 1531-1556
+CHANGELOG.md
+  s_cc5b19145f2aa0::t_35f5db02e4dc28 1-10
+lib/bybit/version.rb
+  s_cc5b19145f2aa0::t_63be7162366f6a 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "5ee73f9f65470f89a0471b44c1130ecf42b1154e",
+  "prompts": {},
+  "sessions": {
+    "s_9b7b41d1e79447": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2828c-1a6a-70d3-8b7a-2eae5ce28f6c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    },
+    "s_cc5b19145f2aa0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d5e-54d9-7c40-835e-602f69bb65f3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    }
+  }
+}
