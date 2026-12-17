@@ -105,6 +105,30 @@ module Bybit
         params = Bybit::Utils::WireKeys.camelize(kwargs)
         @session.sign_request(method: :get, path: '/v5/fiat/trade-query', params: params)
       end
+
+      # Query card limits
+      #
+      # POST /v5/card/limit/get
+      #
+      # @param card_id [String] Card ID owned by the authenticated user. Empty or whitespace-only values are invalid.
+      # @return [Hash] Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+      # @see https://bybit-exchange.github.io/docs/v5/card/limit/get
+      def get_card_limit(card_id:)
+        params = Bybit::Utils::WireKeys.camelize({ cardId: card_id })
+        @session.sign_request(method: :post, path: '/v5/card/limit/get', body: params)
+      end
+
+      # Query card list
+      #
+      # POST /v5/card/list
+      #
+      # @option kwargs [Boolean] :include_final_cards True includes cancelled and disabled cards. False, null, or omission uses the default selection.
+      # @return [Hash] Bybit V5 ApiResponse envelope (retCode / retMsg / result / retExtInfo / time).
+      # @see https://bybit-exchange.github.io/docs/v5/card/list
+      def list_card(**kwargs)
+        params = Bybit::Utils::WireKeys.camelize(kwargs)
+        @session.sign_request(method: :post, path: '/v5/card/list', body: params)
+      end
     end
   end
 end

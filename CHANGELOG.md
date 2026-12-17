@@ -1,3 +1,13 @@
+## 0.1.5 — 2026-12-17
+
+### Added
+- `FiatService#get_card_limit(...)`
+- `FiatService#list_card(...)`
+
+### Sources
+- OpenAPI: `e3cb853cbf16ef0ac10c72534ccba71f766f3a61`
+- Docs: `36f5c53c6e2b13bf850e57c378656b6189b30844`
+
 ## 0.1.4 — 2026-11-30
 
 ### Added

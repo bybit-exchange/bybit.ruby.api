@@ -1528,5 +1528,31 @@ RSpec.describe 'generated REST API contracts' do
     )
     service.set_trade_auto_repay(auto_repay: 'auto_repay-value')
   end
+
+  # endpoint: POST /v5/card/limit/get
+  it 'dispatches this generated endpoint' do
+    session = instance_double(Bybit::Session)
+    service = Bybit::RestApi::FiatService.new(session)
+    expect(session).to receive(:sign_request).with(
+      method: :post,
+      path: '/v5/card/limit/get',
+      body: { cardId: 'card_id-value' }
+    )
+    service.get_card_limit(card_id: 'card_id-value')
+  end
+
+  # endpoint: POST /v5/card/list
+  [true, false].each do |include_final_cards|
+    it "dispatches card list with includeFinalCards=#{include_final_cards}" do
+      session = instance_double(Bybit::Session)
+      service = Bybit::RestApi::FiatService.new(session)
+      expect(session).to receive(:sign_request).with(
+        method: :post,
+        path: '/v5/card/list',
+        body: { includeFinalCards: include_final_cards }
+      )
+      service.list_card(include_final_cards: include_final_cards)
+    end
+  end
   # gen-sdk-ruby:generated-service-specs:end
 end
